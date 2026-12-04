@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Aula_A1",
+    "direccion": "Plaza de la Constitución S/N, Centro Histórico, CDMX",
+    "categoria": "Turismo",
+    "lat": -17.332103133350696,
+    "lon": -66.2265781049847,
+    "descripcion": "Plaza principal de la Ciudad de México."
+  },
+  {
+    "id": 2,
+    "nombre": "Ángel de la Independencia",
+    "direccion": "Paseo de la Reforma, Juárez, CDMX",
+    "categoria": "Turismo",
+    "lat": 19.4270,
+    "lon": -99.1677,
+    "descripcion": "Monumento emblemático sobre Paseo de la Reforma."
+  },
+  {
+    "id": 3,
+    "nombre": "Castillo de Chapultepec",
+    "direccion": "Bosque de Chapultepec I Sección, CDMX",
+    "categoria": "Turismo",
+    "lat": 19.4204,
+    "lon": -99.1817,
+    "descripcion": "Museo Nacional de Historia dentro del bosque."
+  },
+  {
+    "id": 4,
+    "nombre": "Basílica de Guadalupe",
+    "direccion": "Plaza de las Américas 1, Villa de Guadalupe, CDMX",
+    "categoria": "Religioso",
+    "lat": 19.4847,
+    "lon": -99.1174,
+    "descripcion": "Santuario mariano más visitado de América."
+  },
+  {
+    "id": 5,
+    "nombre": "Estadio Azteca",
+    "direccion": "Calz. de Tlalpan 3465, Santa Úrsula Coapa, CDMX",
+    "categoria": "Deporte",
+    "lat": 19.3029,
+    "lon": -99.1505,
+    "descripcion": "Estadio histórico del fútbol mexicano."
+  },
+  {
+    "id": 6,
+    "nombre": "Aeropuerto Internacional (AICM) T1",
+    "direccion": "Av. Capitán Carlos León S/N, Peñón de los Baños, CDMX",
+    "categoria": "Transporte",
+    "lat": 19.4363,
+    "lon": -99.0721,
+    "descripcion": "Terminal 1 del Aeropuerto Internacional de la CDMX."
+  },
+  {
+    "id": 7,
+    "nombre": "Ciudad Universitaria (UNAM)",
+    "direccion": "Coyoacán, CDMX",
+    "categoria": "Educación",
+    "lat": 19.3322,
+    "lon": -99.1876,
+    "descripcion": "Campus central de la UNAM, Patrimonio de la Humanidad."
+  },
+  {
+    "id": 8,
+    "nombre": "Mercado de Coyoacán",
+    "direccion": "Ignacio Allende, Del Carmen, Coyoacán, CDMX",
+    "categoria": "Compras",
+    "lat": 19.3524,
+    "lon": -99.1615,
+    "descripcion": "Mercado tradicional con comida típica y artesanías."
+  }
+]
